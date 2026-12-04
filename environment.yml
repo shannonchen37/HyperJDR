@@ -1,0 +1,13 @@
+name: hyperjdr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.14.1      # CUDA 12.6 build used for the reported runs
+      - numpy==2.5.5
+      - scipy==1.18.1
+      - pandas==3.1.2
+      - matplotlib==3.11.2
+      - tabulate==0.10.0

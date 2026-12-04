@@ -1,0 +1,2 @@
+Separation,Gaussian gap (true),Gaussian gap (learned),TC true (nats),TC learned (density read-out),density gap held-out vs shuffled,Valleys visited,Gain over Gaussian fit (GD),Gain over Gaussian fit (Langevin)
+none,0.079 ± 0.003,0.078 ± 0.003,1.478 ± 0.062,1.590 ± 0.010,9.905 ± 0.376,nan ± nan,-0.010 ± 0.002,-0.010 ± 0.001

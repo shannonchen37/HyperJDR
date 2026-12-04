@@ -1,0 +1,167 @@
+[
+ {
+  "seed": 0,
+  "t": 0.3,
+  "cos_true_pull": 0.9961280226707458,
+  "force_rel_err": 0.01261444203555584,
+  "force_err_sq_feature_units": 0.0005555443931370974,
+  "force_drawvar_feature_units": 0.03427518159151077,
+  "nmse_fixed_t": 0.3511907160282135
+ },
+ {
+  "seed": 0,
+  "t": 0.5,
+  "cos_true_pull": 0.986935555934906,
+  "force_rel_err": 0.036507416516542435,
+  "force_err_sq_feature_units": 0.012905087321996689,
+  "force_drawvar_feature_units": 0.2986171841621399,
+  "nmse_fixed_t": 0.2822636067867279
+ },
+ {
+  "seed": 0,
+  "t": 0.7,
+  "cos_true_pull": 0.6288987398147583,
+  "force_rel_err": 1.4301620721817017,
+  "force_err_sq_feature_units": 0.3139078915119171,
+  "force_drawvar_feature_units": 0.28355392813682556,
+  "nmse_fixed_t": 0.2518748641014099
+ },
+ {
+  "seed": 0,
+  "t": 0.85,
+  "cos_true_pull": 0.14602568745613098,
+  "force_rel_err": 70.23294830322266,
+  "force_err_sq_feature_units": 7.5699357986450195,
+  "force_drawvar_feature_units": 1.0237504243850708,
+  "nmse_fixed_t": 0.5072796940803528
+ },
+ {
+  "seed": 0,
+  "t": 0.95,
+  "cos_true_pull": 0.08716405183076859,
+  "force_rel_err": 10992.1171875,
+  "force_err_sq_feature_units": 1042.21826171875,
+  "force_drawvar_feature_units": 11.723938941955566,
+  "nmse_fixed_t": NaN
+ },
+ {
+  "seed": 0,
+  "t": "anneal 0.5->0.9",
+  "nmse_fixed_t": 0.5551628470420837
+ },
+ {
+  "seed": 0,
+  "t": "anneal 0.3->0.7",
+  "nmse_fixed_t": 0.24587152898311615
+ },
+ {
+  "seed": 1,
+  "t": 0.3,
+  "cos_true_pull": 0.9963514804840088,
+  "force_rel_err": 0.013678557239472866,
+  "force_err_sq_feature_units": 0.0006161947385407984,
+  "force_drawvar_feature_units": 0.0359286405146122,
+  "nmse_fixed_t": 0.35589599609375
+ },
+ {
+  "seed": 1,
+  "t": 0.5,
+  "cos_true_pull": 0.9885572195053101,
+  "force_rel_err": 0.03317965194582939,
+  "force_err_sq_feature_units": 0.013394060544669628,
+  "force_drawvar_feature_units": 0.3383578956127167,
+  "nmse_fixed_t": 0.28680041432380676
+ },
+ {
+  "seed": 1,
+  "t": 0.7,
+  "cos_true_pull": 0.6992498636245728,
+  "force_rel_err": 0.9531208872795105,
+  "force_err_sq_feature_units": 0.32838302850723267,
+  "force_drawvar_feature_units": 0.31364569067955017,
+  "nmse_fixed_t": 0.26331037282943726
+ },
+ {
+  "seed": 1,
+  "t": 0.85,
+  "cos_true_pull": 0.19095616042613983,
+  "force_rel_err": 32.053993225097656,
+  "force_err_sq_feature_units": 7.717037200927734,
+  "force_drawvar_feature_units": 1.0220286846160889,
+  "nmse_fixed_t": 0.43115270137786865
+ },
+ {
+  "seed": 1,
+  "t": 0.95,
+  "cos_true_pull": 0.09129060059785843,
+  "force_rel_err": 4850.72607421875,
+  "force_err_sq_feature_units": 1145.6099853515625,
+  "force_drawvar_feature_units": 12.440184593200684,
+  "nmse_fixed_t": NaN
+ },
+ {
+  "seed": 1,
+  "t": "anneal 0.5->0.9",
+  "nmse_fixed_t": 0.5389100909233093
+ },
+ {
+  "seed": 1,
+  "t": "anneal 0.3->0.7",
+  "nmse_fixed_t": 0.2525811195373535
+ },
+ {
+  "seed": 2,
+  "t": 0.3,
+  "cos_true_pull": 0.9958495497703552,
+  "force_rel_err": 0.013420959934592247,
+  "force_err_sq_feature_units": 0.000584599853027612,
+  "force_drawvar_feature_units": 0.03548258915543556,
+  "nmse_fixed_t": 0.35628536343574524
+ },
+ {
+  "seed": 2,
+  "t": 0.5,
+  "cos_true_pull": 0.9866260290145874,
+  "force_rel_err": 0.035025373101234436,
+  "force_err_sq_feature_units": 0.013525695540010929,
+  "force_drawvar_feature_units": 0.3310476839542389,
+  "nmse_fixed_t": 0.28804606199264526
+ },
+ {
+  "seed": 2,
+  "t": 0.7,
+  "cos_true_pull": 0.6514257192611694,
+  "force_rel_err": 1.1777291297912598,
+  "force_err_sq_feature_units": 0.3451002240180969,
+  "force_drawvar_feature_units": 0.3472697138786316,
+  "nmse_fixed_t": 0.26535847783088684
+ },
+ {
+  "seed": 2,
+  "t": 0.85,
+  "cos_true_pull": 0.15378013253211975,
+  "force_rel_err": 32.24668502807617,
+  "force_err_sq_feature_units": 7.772347927093506,
+  "force_drawvar_feature_units": 1.1630561351776123,
+  "nmse_fixed_t": 0.48028141260147095
+ },
+ {
+  "seed": 2,
+  "t": 0.95,
+  "cos_true_pull": 0.048590317368507385,
+  "force_rel_err": 5623.9423828125,
+  "force_err_sq_feature_units": 1275.723388671875,
+  "force_drawvar_feature_units": 12.62910270690918,
+  "nmse_fixed_t": NaN
+ },
+ {
+  "seed": 2,
+  "t": "anneal 0.5->0.9",
+  "nmse_fixed_t": 0.49404600262641907
+ },
+ {
+  "seed": 2,
+  "t": "anneal 0.3->0.7",
+  "nmse_fixed_t": 0.2536090016365051
+ }
+]

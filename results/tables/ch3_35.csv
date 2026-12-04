@@ -1,0 +1,5 @@
+Model,d,(a) Independent err,(b) Gaussian ρ=0.6 err,(c) Mixture err,(c) modes: TV,(c) both modes found
+JiT on whole hyperedges,8,0.004 ± 0.000,0.003 ± 0.000,0.003 ± 0.000,0.070 ± 0.003,1.000 ± 0.000
+JiT on whole hyperedges,512,0.015 ± 0.000,0.086 ± 0.022,0.042 ± 0.002,0.086 ± 0.006,1.000 ± 0.000
+JiT node by node,8,0.005 ± 0.000,0.499 ± 0.006,0.735 ± 0.006,0.871 ± 0.003,0.000 ± 0.000
+JiT node by node,512,0.016 ± 0.000,0.508 ± 0.007,0.752 ± 0.010,0.875 ± 0.002,0.000 ± 0.000

@@ -1,0 +1,16 @@
+{
+ "exp": "3.5",
+ "kind": "indep",
+ "d": 8,
+ "seed": 1,
+ "R2_true": 0.0,
+ "whole_err": 0.004172331187874079,
+ "whole_dep": 0.004104821942746639,
+ "whole_comember_sens": 0.001109082018956542,
+ "true_comember_sens": 0.0,
+ "whole_train_s": 495.7516496181488,
+ "node_err": 0.005182088352739811,
+ "node_dep": 0.005147491581737995,
+ "node_comember_sens": 0.0,
+ "node_train_s": 528.211350440979
+}

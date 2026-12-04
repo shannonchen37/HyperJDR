@@ -1,0 +1,4 @@
+ρ,MAE gain vs h(μ) smoothed,MAE vs h(μ) raw ρ,gain low/high μ (measured),h low/high (closed form),shape,coupling sign from pulls
+0.2,0.056 ± 0.001,0.084 ± 0.001,0.692 / 0.456,0.798 / 0.494,"low-pass,low-pass,low-pass","1,1,1"
+0.0,0.006 ± 0.000,0.091 ± 0.000,0.591 / 0.590,0.591 / 0.591,"flat,flat,flat","0,0,-1"
+-0.3,0.026 ± 0.003,0.139 ± 0.003,0.335 / 0.782,0.318 / 0.747,"high-pass,high-pass,high-pass","-1,-1,-1"

@@ -1,0 +1,67 @@
+{
+ "m4_learned": {
+  "gd": {
+   "rounds_to_1e-3": 2137,
+   "err_at": {
+    "100": 0.11971015483140945,
+    "500": 0.0537588968873024,
+    "1500": 0.02863800898194313,
+    "3000": 7.186363654909655e-05,
+    "8000": 1.820474039959663e-06
+   },
+   "rate_per_round": 0.9970107243733218
+  },
+  "hb": {
+   "rounds_to_1e-3": 416,
+   "err_at": {
+    "100": 0.051546256989240646,
+    "500": 0.00019166615675203502,
+    "1500": 1.7684020576780313e-06
+   },
+   "rate_per_round": 0.9823131592583292
+  }
+ },
+ "t2_traj": [
+  {
+   "round": 1,
+   "norm_X_rel": 1.0,
+   "rel_err_total_force": 0.31136825680732727,
+   "cos_total_force": 0.9689748883247375,
+   "learned_force_norm_rel_to_exact": 1.1583486795425415
+  },
+  {
+   "round": 4,
+   "norm_X_rel": 0.3085203468799591,
+   "rel_err_total_force": 1.0071650743484497,
+   "cos_total_force": 0.39555367827415466,
+   "learned_force_norm_rel_to_exact": 0.8088868856430054
+  },
+  {
+   "round": 16,
+   "norm_X_rel": 0.2339036613702774,
+   "rel_err_total_force": 1.0007190704345703,
+   "cos_total_force": -0.0318467803299427,
+   "learned_force_norm_rel_to_exact": 0.017679648473858833
+  },
+  {
+   "round": 64,
+   "norm_X_rel": 0.23451778292655945,
+   "rel_err_total_force": 1.0,
+   "cos_total_force": 0.004380825441330671,
+   "learned_force_norm_rel_to_exact": 7.096509762050118e-07
+  }
+ ],
+ "t2_end": {
+  "norm_X_rel": 0.23451778292655945,
+  "learned_force_rel_to_X": 0.9366437792778015,
+  "exact_force_rel_to_X": 0.8081255555152893,
+  "prior_force_rel": 0.5878841876983643,
+  "hyper_force_rel": 0.40727096796035767
+ },
+ "t2_force_at_zero_per_node": 0.16488821804523468,
+ "t2_consensus": {
+  "hyper_force_rel": 1.6064149141311646,
+  "prior_force_rel": 2.2775368690490723,
+  "exact_hyper_force_rel": 0.0
+ }
+}

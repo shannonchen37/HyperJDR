@@ -1,0 +1,3 @@
+structure,Q_min_eig,H_min_eig,camp_acc_observed,camp_acc_filled,frac_negative_couplings,frac_negative_after_camp_flip,best_flip_frac_negative_14node_sub,negative_triangles_frac,signed_laplacian_min_eig,no_spring_norm_ratio,no_spring_camp_pattern_corr
+balanced,-0.125,0.8749999999999984,0.7332500000000001,0.9240833333333334,0.639751552795031,0.0,0.0,0.0,1.7594661011024e-16,0.13116618337558478,1.0
+frustrated,0.50055135094288,1.50055135094288,0.7391666666666666,0.744,1.0,0.43636363636363634,0.17647058823529413,1.0,0.6994679337238516,0.0,0.0

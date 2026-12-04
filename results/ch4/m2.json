@@ -1,0 +1,878 @@
+[
+ {
+  "setting": "none",
+  "seed": 0,
+  "mean_agg": {
+   "nmse": 0.23937872052192688,
+   "diff_kept": 0.8865939378738403,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.22690436244010925,
+   "diff_kept": 0.9537824392318726,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "H_min_eig": 3.3524826998189554
+  },
+  "phenom": {
+   "nmse": 0.3372219204902649,
+   "diff_kept": 0.8635993003845215,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.23549410700798035,
+   "diff_kept": 0.9375395774841309,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.2573143541812897,
+   "diff_kept": 0.970736026763916,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "jdr_langevin": {
+   "nmse": 0.2362637221813202,
+   "diff_kept": 0.9596046805381775,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "oracle_post_mean": {
+   "nmse": 0.21999114751815796,
+   "diff_kept": 0.9108894467353821,
+   "valley_tv": 0.0,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "internal": {
+   "nmse": 0.23200632631778717,
+   "diff_kept": 0.9145077466964722,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "observed": {
+   "nmse": 0.3551992177963257,
+   "diff_kept": 1.0617051124572754,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  }
+ },
+ {
+  "setting": "none",
+  "seed": 1,
+  "mean_agg": {
+   "nmse": 0.24735721945762634,
+   "diff_kept": 0.8987997770309448,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.23294053971767426,
+   "diff_kept": 0.9538946747779846,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "H_min_eig": 3.4250981206423656
+  },
+  "phenom": {
+   "nmse": 0.3439212441444397,
+   "diff_kept": 0.8631113767623901,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.24517741799354553,
+   "diff_kept": 0.9594845175743103,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.26555442810058594,
+   "diff_kept": 0.9866445660591125,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "jdr_langevin": {
+   "nmse": 0.24424633383750916,
+   "diff_kept": 0.9775999188423157,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "oracle_post_mean": {
+   "nmse": 0.2261696457862854,
+   "diff_kept": 0.9092494249343872,
+   "valley_tv": 0.0,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "internal": {
+   "nmse": 0.24160447716712952,
+   "diff_kept": 0.9169014692306519,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "observed": {
+   "nmse": 0.36336877942085266,
+   "diff_kept": 1.066001296043396,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  }
+ },
+ {
+  "setting": "none",
+  "seed": 2,
+  "mean_agg": {
+   "nmse": 0.24140775203704834,
+   "diff_kept": 0.8884035348892212,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.22796906530857086,
+   "diff_kept": 0.9541290998458862,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "H_min_eig": 3.3989431445954037
+  },
+  "phenom": {
+   "nmse": 0.34226104617118835,
+   "diff_kept": 0.7829708456993103,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "l1": 0,
+   "l2": 0.3
+  },
+  "jdr_gd": {
+   "nmse": 0.2407378852367401,
+   "diff_kept": 0.9381073117256165,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.26096591353416443,
+   "diff_kept": 0.9729098081588745,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "jdr_langevin": {
+   "nmse": 0.23881106078624725,
+   "diff_kept": 0.9630462527275085,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "oracle_post_mean": {
+   "nmse": 0.22195369005203247,
+   "diff_kept": 0.9069825410842896,
+   "valley_tv": 0.0,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "internal": {
+   "nmse": 0.2371176928281784,
+   "diff_kept": 0.9087417125701904,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  },
+  "observed": {
+   "nmse": 0.3640959560871124,
+   "diff_kept": 1.0607070922851562,
+   "valley_tv": NaN,
+   "valleys_visited": NaN,
+   "n_amb": 0
+  }
+ },
+ {
+  "setting": "low",
+  "seed": 0,
+  "mean_agg": {
+   "nmse": 0.24686238169670105,
+   "diff_kept": 0.8831518888473511,
+   "valley_tv": 0.48315972089767456,
+   "valleys_visited": 1.0,
+   "n_amb": 93,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.23270805180072784,
+   "diff_kept": 0.9503878355026245,
+   "valley_tv": 0.48315972089767456,
+   "valleys_visited": 1.0,
+   "n_amb": 93,
+   "H_min_eig": 2.2142471461368394
+  },
+  "phenom": {
+   "nmse": 0.3423096537590027,
+   "diff_kept": 0.8589377403259277,
+   "valley_tv": 0.48011451959609985,
+   "valleys_visited": 1.0,
+   "n_amb": 93,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.2403307557106018,
+   "diff_kept": 0.933234453201294,
+   "valley_tv": 0.46194249391555786,
+   "valleys_visited": 1.0,
+   "n_amb": 93,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.26200786232948303,
+   "diff_kept": 0.9660742282867432,
+   "valley_tv": 0.17899054288864136,
+   "valleys_visited": 1.9892473220825195,
+   "n_amb": 93
+  },
+  "jdr_langevin": {
+   "nmse": 0.24021999537944794,
+   "diff_kept": 0.9539322257041931,
+   "valley_tv": 0.15603408217430115,
+   "valleys_visited": 2.0,
+   "n_amb": 93
+  },
+  "oracle_post_mean": {
+   "nmse": 0.21944038569927216,
+   "diff_kept": 0.911332368850708,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 93
+  },
+  "internal": {
+   "nmse": 0.2397741824388504,
+   "diff_kept": 0.9123852252960205,
+   "valley_tv": 0.4885360598564148,
+   "valleys_visited": 1.0,
+   "n_amb": 93
+  },
+  "observed": {
+   "nmse": 0.35967037081718445,
+   "diff_kept": 1.0558278560638428,
+   "valley_tv": 0.48315972089767456,
+   "valleys_visited": 1.0,
+   "n_amb": 93
+  }
+ },
+ {
+  "setting": "low",
+  "seed": 1,
+  "mean_agg": {
+   "nmse": 0.252694696187973,
+   "diff_kept": 0.8954346179962158,
+   "valley_tv": 0.47414159774780273,
+   "valleys_visited": 1.0,
+   "n_amb": 91,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.23613500595092773,
+   "diff_kept": 0.9515682458877563,
+   "valley_tv": 0.47414159774780273,
+   "valleys_visited": 1.0,
+   "n_amb": 91,
+   "H_min_eig": 2.245780909616568
+  },
+  "phenom": {
+   "nmse": 0.34763702750205994,
+   "diff_kept": 0.8590068817138672,
+   "valley_tv": 0.47414159774780273,
+   "valleys_visited": 1.0,
+   "n_amb": 91,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.24654915928840637,
+   "diff_kept": 0.9548768401145935,
+   "valley_tv": 0.47718116641044617,
+   "valleys_visited": 1.0,
+   "n_amb": 91,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.2680055499076843,
+   "diff_kept": 0.9826522469520569,
+   "valley_tv": 0.22560779750347137,
+   "valleys_visited": 1.9560439586639404,
+   "n_amb": 91
+  },
+  "jdr_langevin": {
+   "nmse": 0.24571838974952698,
+   "diff_kept": 0.9735140800476074,
+   "valley_tv": 0.16372473537921906,
+   "valleys_visited": 2.0,
+   "n_amb": 91
+  },
+  "oracle_post_mean": {
+   "nmse": 0.22583425045013428,
+   "diff_kept": 0.9093628525733948,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 91
+  },
+  "internal": {
+   "nmse": 0.24609239399433136,
+   "diff_kept": 0.9136462211608887,
+   "valley_tv": 0.47963598370552063,
+   "valleys_visited": 1.0,
+   "n_amb": 91
+  },
+  "observed": {
+   "nmse": 0.3659566342830658,
+   "diff_kept": 1.0608054399490356,
+   "valley_tv": 0.47414159774780273,
+   "valleys_visited": 1.0,
+   "n_amb": 91
+  }
+ },
+ {
+  "setting": "low",
+  "seed": 2,
+  "mean_agg": {
+   "nmse": 0.2481762170791626,
+   "diff_kept": 0.8865222334861755,
+   "valley_tv": 0.48281508684158325,
+   "valleys_visited": 1.0,
+   "n_amb": 69,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.23441572487354279,
+   "diff_kept": 0.9510427713394165,
+   "valley_tv": 0.48281508684158325,
+   "valleys_visited": 1.0,
+   "n_amb": 69,
+   "H_min_eig": 2.187162685543133
+  },
+  "phenom": {
+   "nmse": 0.3475205898284912,
+   "diff_kept": 0.778684675693512,
+   "valley_tv": 0.4841148257255554,
+   "valleys_visited": 1.0,
+   "n_amb": 69,
+   "l1": 0,
+   "l2": 0.3
+  },
+  "jdr_gd": {
+   "nmse": 0.2456926703453064,
+   "diff_kept": 0.9400336146354675,
+   "valley_tv": 0.47050926089286804,
+   "valleys_visited": 1.0,
+   "n_amb": 69,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.2667422592639923,
+   "diff_kept": 0.9727829694747925,
+   "valley_tv": 0.211017906665802,
+   "valleys_visited": 1.9710144996643066,
+   "n_amb": 69
+  },
+  "jdr_langevin": {
+   "nmse": 0.2435353547334671,
+   "diff_kept": 0.9623749256134033,
+   "valley_tv": 0.1591414213180542,
+   "valleys_visited": 2.0,
+   "n_amb": 69
+  },
+  "oracle_post_mean": {
+   "nmse": 0.22207492589950562,
+   "diff_kept": 0.9066401720046997,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 69
+  },
+  "internal": {
+   "nmse": 0.24531744420528412,
+   "diff_kept": 0.9068425893783569,
+   "valley_tv": 0.4900614619255066,
+   "valleys_visited": 1.0,
+   "n_amb": 69
+  },
+  "observed": {
+   "nmse": 0.36765244603157043,
+   "diff_kept": 1.0547065734863281,
+   "valley_tv": 0.48281508684158325,
+   "valleys_visited": 1.0,
+   "n_amb": 69
+  }
+ },
+ {
+  "setting": "medium",
+  "seed": 0,
+  "mean_agg": {
+   "nmse": 0.2737056314945221,
+   "diff_kept": 0.8714547157287598,
+   "valley_tv": 0.5861703753471375,
+   "valleys_visited": 1.0,
+   "n_amb": 23,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.2503156065940857,
+   "diff_kept": 0.9392123818397522,
+   "valley_tv": 0.5861703753471375,
+   "valleys_visited": 1.0,
+   "n_amb": 23,
+   "H_min_eig": 0.6042718670784817
+  },
+  "phenom": {
+   "nmse": 0.3671010732650757,
+   "diff_kept": 0.8376576900482178,
+   "valley_tv": 0.5861703753471375,
+   "valleys_visited": 1.0,
+   "n_amb": 23,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.24424168467521667,
+   "diff_kept": 0.9346417784690857,
+   "valley_tv": 0.5861703753471375,
+   "valleys_visited": 1.0,
+   "n_amb": 23,
+   "t": 0.7,
+   "eta": 0.05
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.25940704345703125,
+   "diff_kept": 0.9628735780715942,
+   "valley_tv": 0.3255348205566406,
+   "valleys_visited": 1.6521739959716797,
+   "n_amb": 23
+  },
+  "jdr_langevin": {
+   "nmse": 0.22940218448638916,
+   "diff_kept": 0.9441676735877991,
+   "valley_tv": 0.202906534075737,
+   "valleys_visited": 1.95652174949646,
+   "n_amb": 23
+  },
+  "oracle_post_mean": {
+   "nmse": 0.20244617760181427,
+   "diff_kept": 0.9197213053703308,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 23
+  },
+  "internal": {
+   "nmse": 0.2615409791469574,
+   "diff_kept": 0.9040375351905823,
+   "valley_tv": 0.6079095602035522,
+   "valleys_visited": 1.0,
+   "n_amb": 23
+  },
+  "observed": {
+   "nmse": 0.378593385219574,
+   "diff_kept": 1.0291788578033447,
+   "valley_tv": 0.5861703753471375,
+   "valleys_visited": 1.0,
+   "n_amb": 23
+  }
+ },
+ {
+  "setting": "medium",
+  "seed": 1,
+  "mean_agg": {
+   "nmse": 0.2782965302467346,
+   "diff_kept": 0.8832169771194458,
+   "valley_tv": 0.5406640768051147,
+   "valleys_visited": 1.0,
+   "n_amb": 30,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.2538086473941803,
+   "diff_kept": 0.9410528540611267,
+   "valley_tv": 0.5406640768051147,
+   "valleys_visited": 1.0,
+   "n_amb": 30,
+   "H_min_eig": 0.6068465166234187
+  },
+  "phenom": {
+   "nmse": 0.37153324484825134,
+   "diff_kept": 0.8378796577453613,
+   "valley_tv": 0.5406640768051147,
+   "valleys_visited": 1.0,
+   "n_amb": 30,
+   "l1": 0.03,
+   "l2": 0.1
+  },
+  "jdr_gd": {
+   "nmse": 0.2613251209259033,
+   "diff_kept": 0.9506465196609497,
+   "valley_tv": 0.5406640768051147,
+   "valleys_visited": 1.0,
+   "n_amb": 30,
+   "t": 0.7,
+   "eta": 0.05
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.2599988579750061,
+   "diff_kept": 0.9766595363616943,
+   "valley_tv": 0.31552568078041077,
+   "valleys_visited": 1.633333444595337,
+   "n_amb": 30
+  },
+  "jdr_langevin": {
+   "nmse": 0.23389489948749542,
+   "diff_kept": 0.9625277519226074,
+   "valley_tv": 0.2031373828649521,
+   "valleys_visited": 1.9666668176651,
+   "n_amb": 30
+  },
+  "oracle_post_mean": {
+   "nmse": 0.2100750356912613,
+   "diff_kept": 0.920137345790863,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 30
+  },
+  "internal": {
+   "nmse": 0.26935848593711853,
+   "diff_kept": 0.9033166766166687,
+   "valley_tv": 0.5656640529632568,
+   "valleys_visited": 1.0,
+   "n_amb": 30
+  },
+  "observed": {
+   "nmse": 0.3833576738834381,
+   "diff_kept": 1.0342869758605957,
+   "valley_tv": 0.5406640768051147,
+   "valleys_visited": 1.0,
+   "n_amb": 30
+  }
+ },
+ {
+  "setting": "medium",
+  "seed": 2,
+  "mean_agg": {
+   "nmse": 0.27398157119750977,
+   "diff_kept": 0.8759428262710571,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.253911554813385,
+   "diff_kept": 0.9397949576377869,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "H_min_eig": 0.5598580505670238
+  },
+  "phenom": {
+   "nmse": 0.37147581577301025,
+   "diff_kept": 0.7596268653869629,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "l1": 0,
+   "l2": 0.3
+  },
+  "jdr_gd": {
+   "nmse": 0.2589207887649536,
+   "diff_kept": 0.9409700632095337,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "t": 0.7,
+   "eta": 0.05
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.2711956799030304,
+   "diff_kept": 0.9655563831329346,
+   "valley_tv": 0.331095427274704,
+   "valleys_visited": 1.6799999475479126,
+   "n_amb": 25
+  },
+  "jdr_langevin": {
+   "nmse": 0.2348221242427826,
+   "diff_kept": 0.9524533748626709,
+   "valley_tv": 0.22142215073108673,
+   "valleys_visited": 1.8799999952316284,
+   "n_amb": 25
+  },
+  "oracle_post_mean": {
+   "nmse": 0.2011190801858902,
+   "diff_kept": 0.9142221212387085,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  },
+  "internal": {
+   "nmse": 0.26606905460357666,
+   "diff_kept": 0.8980922102928162,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  },
+  "observed": {
+   "nmse": 0.3841705620288849,
+   "diff_kept": 1.0278823375701904,
+   "valley_tv": 0.6122124195098877,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  }
+ },
+ {
+  "setting": "high",
+  "seed": 0,
+  "mean_agg": {
+   "nmse": 0.3271971642971039,
+   "diff_kept": 0.8454352021217346,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.2782224416732788,
+   "diff_kept": 0.9231902360916138,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20,
+   "H_min_eig": 0.17511187734308054
+  },
+  "phenom": {
+   "nmse": 0.4223830997943878,
+   "diff_kept": 0.9614362716674805,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20,
+   "l1": 0,
+   "l2": 0
+  },
+  "jdr_gd": {
+   "nmse": 0.34830841422080994,
+   "diff_kept": 0.8635055422782898,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.3467079997062683,
+   "diff_kept": 0.9039263725280762,
+   "valley_tv": 0.5887575745582581,
+   "valleys_visited": 1.0500000715255737,
+   "n_amb": 20
+  },
+  "jdr_langevin": {
+   "nmse": 0.2403535693883896,
+   "diff_kept": 0.9272964596748352,
+   "valley_tv": 0.40393510460853577,
+   "valleys_visited": 1.899999976158142,
+   "n_amb": 20
+  },
+  "oracle_post_mean": {
+   "nmse": 0.16170193254947662,
+   "diff_kept": 0.9341199994087219,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 20
+  },
+  "internal": {
+   "nmse": 0.309136301279068,
+   "diff_kept": 0.8811355829238892,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20
+  },
+  "observed": {
+   "nmse": 0.4224708378314972,
+   "diff_kept": 0.9616765975952148,
+   "valley_tv": 0.6250075697898865,
+   "valleys_visited": 1.0,
+   "n_amb": 20
+  }
+ },
+ {
+  "setting": "high",
+  "seed": 1,
+  "mean_agg": {
+   "nmse": 0.33303824067115784,
+   "diff_kept": 0.8531767129898071,
+   "valley_tv": 0.5800007581710815,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.28287452459335327,
+   "diff_kept": 0.9230974912643433,
+   "valley_tv": 0.5800007581710815,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "H_min_eig": 0.17168752485383712
+  },
+  "phenom": {
+   "nmse": 0.42788568139076233,
+   "diff_kept": 0.9649548530578613,
+   "valley_tv": 0.5800007581710815,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "l1": 0,
+   "l2": 0
+  },
+  "jdr_gd": {
+   "nmse": 0.3638284504413605,
+   "diff_kept": 0.8810779452323914,
+   "valley_tv": 0.5800007581710815,
+   "valleys_visited": 1.0,
+   "n_amb": 25,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.36477428674697876,
+   "diff_kept": 0.9247705936431885,
+   "valley_tv": 0.5520007014274597,
+   "valleys_visited": 1.0399999618530273,
+   "n_amb": 25
+  },
+  "jdr_langevin": {
+   "nmse": 0.2526835501194,
+   "diff_kept": 0.9254373908042908,
+   "valley_tv": 0.3885192275047302,
+   "valleys_visited": 1.9199999570846558,
+   "n_amb": 25
+  },
+  "oracle_post_mean": {
+   "nmse": 0.16969585418701172,
+   "diff_kept": 0.9370313286781311,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  },
+  "internal": {
+   "nmse": 0.31675025820732117,
+   "diff_kept": 0.8768985867500305,
+   "valley_tv": 0.610000729560852,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  },
+  "observed": {
+   "nmse": 0.4279766082763672,
+   "diff_kept": 0.9651960730552673,
+   "valley_tv": 0.5800007581710815,
+   "valleys_visited": 1.0,
+   "n_amb": 25
+  }
+ },
+ {
+  "setting": "high",
+  "seed": 2,
+  "mean_agg": {
+   "nmse": 0.3248097002506256,
+   "diff_kept": 0.8500620126724243,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22,
+   "L": 1
+  },
+  "gauss_fit": {
+   "nmse": 0.28273749351501465,
+   "diff_kept": 0.9229585528373718,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22,
+   "H_min_eig": 0.15297749617109171
+  },
+  "phenom": {
+   "nmse": 0.42338883876800537,
+   "diff_kept": 0.9598348140716553,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22,
+   "l1": 0,
+   "l2": 0
+  },
+  "jdr_gd": {
+   "nmse": 0.3543151021003723,
+   "diff_kept": 0.8650712966918945,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22,
+   "t": 0.7,
+   "eta": 0.02
+  },
+  "jdr_langevin_fixed_t": {
+   "nmse": 0.3581601679325104,
+   "diff_kept": 0.9079481363296509,
+   "valley_tv": 0.5795457363128662,
+   "valleys_visited": 1.0909091234207153,
+   "n_amb": 22
+  },
+  "jdr_langevin": {
+   "nmse": 0.2517724633216858,
+   "diff_kept": 0.9169620275497437,
+   "valley_tv": 0.4111956059932709,
+   "valleys_visited": 1.8181818723678589,
+   "n_amb": 22
+  },
+  "oracle_post_mean": {
+   "nmse": 0.15804409980773926,
+   "diff_kept": 0.9283828735351562,
+   "valley_tv": 0.0,
+   "valleys_visited": 1.0,
+   "n_amb": 22
+  },
+  "internal": {
+   "nmse": 0.30586642026901245,
+   "diff_kept": 0.8709733486175537,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22
+  },
+  "observed": {
+   "nmse": 0.4234793186187744,
+   "diff_kept": 0.9600748419761658,
+   "valley_tv": 0.6250002980232239,
+   "valleys_visited": 1.0,
+   "n_amb": 22
+  }
+ }
+]

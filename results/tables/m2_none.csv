@@ -1,0 +1,8 @@
+Method,Distance to complete features (NMSE),Differences kept,"Valley weights (TV, lower better)"
+Mean aggregation (HGNN) + trained read-out,0.243 ± 0.003,0.891 ± 0.005,nan ± nan
+"Linear, Gaussian fit",0.229 ± 0.003,0.954 ± 0.000,nan ± nan
+Hand-designed energy (PhenomNN-style),0.341 ± 0.003,0.837 ± 0.038,nan ± nan
+"HyperJDR, gradient steps",0.240 ± 0.004,0.945 ± 0.010,nan ± nan
+"HyperJDR, Langevin sampling",0.240 ± 0.003,0.967 ± 0.008,nan ± nan
+Denoiser internal states + read-out (reference),0.237 ± 0.004,0.913 ± 0.003,nan ± nan
+Observations only,0.361 ± 0.004,1.063 ± 0.002,nan ± nan

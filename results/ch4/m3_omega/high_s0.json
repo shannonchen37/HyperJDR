@@ -1,0 +1,10 @@
+{
+ "setting": "high",
+ "seed": 0,
+ "TC_true": 1.8039655685424805,
+ "Omega_true": -0.3417196273803711,
+ "TC_learned": 1.82621431350708,
+ "Omega_learned": -0.4510054588317871,
+ "TC_true_same_estimator": 1.7850122451782227,
+ "Omega_true_same_estimator": -0.3283662497997284
+}

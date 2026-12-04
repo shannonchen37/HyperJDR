@@ -1,0 +1,28 @@
+{
+ "balanced": {
+  "Q_min_eig": -0.125,
+  "H_min_eig": 0.8749999999999984,
+  "camp_acc_observed": 0.7332500000000001,
+  "camp_acc_filled": 0.9240833333333334,
+  "frac_negative_couplings": 0.639751552795031,
+  "frac_negative_after_camp_flip": 0.0,
+  "best_flip_frac_negative_14node_sub": 0.0,
+  "negative_triangles_frac": 0.0,
+  "signed_laplacian_min_eig": 1.7594661011024e-16,
+  "no_spring_norm_ratio": 0.13116618337558478,
+  "no_spring_camp_pattern_corr": 1.0
+ },
+ "frustrated": {
+  "Q_min_eig": 0.50055135094288,
+  "H_min_eig": 1.50055135094288,
+  "camp_acc_observed": 0.7391666666666666,
+  "camp_acc_filled": 0.744,
+  "frac_negative_couplings": 1.0,
+  "frac_negative_after_camp_flip": 0.43636363636363634,
+  "best_flip_frac_negative_14node_sub": 0.17647058823529413,
+  "negative_triangles_frac": 1.0,
+  "signed_laplacian_min_eig": 0.6994679337238516,
+  "no_spring_norm_ratio": 0.0,
+  "no_spring_camp_pattern_corr": 0.0
+ }
+}

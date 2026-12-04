@@ -1,0 +1,132 @@
+{
+ "rows": [
+  {
+   "rho": 0.2,
+   "sigma": 0.3,
+   "kappa": 1.1428015816305437,
+   "rounds_gd": 5,
+   "rounds_hb": 5
+  },
+  {
+   "rho": 0.2,
+   "sigma": 1,
+   "kappa": 2.406198908000768,
+   "rounds_gd": 15,
+   "rounds_hb": 10
+  },
+  {
+   "rho": 0.2,
+   "sigma": 3,
+   "kappa": 7.327895086003457,
+   "rounds_gd": 46,
+   "rounds_hb": 21
+  },
+  {
+   "rho": 0.2,
+   "sigma": 10,
+   "kappa": 11.51363669533284,
+   "rounds_gd": 72,
+   "rounds_hb": 27
+  },
+  {
+   "rho": 0.2,
+   "sigma": 30,
+   "kappa": 12.162769721726045,
+   "rounds_gd": 76,
+   "rounds_hb": 28
+  },
+  {
+   "rho": 0.2,
+   "sigma": 100,
+   "kappa": 12.241722058565143,
+   "rounds_gd": 77,
+   "rounds_hb": 28
+  },
+  {
+   "rho": 0.24,
+   "sigma": 0.3,
+   "kappa": 1.1724050824470582,
+   "rounds_gd": 6,
+   "rounds_hb": 5
+  },
+  {
+   "rho": 0.24,
+   "sigma": 1,
+   "kappa": 2.869738160222628,
+   "rounds_gd": 18,
+   "rounds_hb": 12
+  },
+  {
+   "rho": 0.24,
+   "sigma": 3,
+   "kappa": 14.901096756437799,
+   "rounds_gd": 93,
+   "rounds_hb": 31
+  },
+  {
+   "rho": 0.24,
+   "sigma": 10,
+   "kappa": 52.86135042953274,
+   "rounds_gd": 322,
+   "rounds_hb": 61
+  },
+  {
+   "rho": 0.24,
+   "sigma": 30,
+   "kappa": 69.24444512232002,
+   "rounds_gd": 420,
+   "rounds_hb": 70
+  },
+  {
+   "rho": 0.24,
+   "sigma": 100,
+   "kappa": 71.78813399268691,
+   "rounds_gd": 436,
+   "rounds_hb": 71
+  },
+  {
+   "rho": 0.249,
+   "sigma": 0.3,
+   "kappa": 1.1792307322860318,
+   "rounds_gd": 6,
+   "rounds_hb": 5
+  },
+  {
+   "rho": 0.249,
+   "sigma": 1,
+   "kappa": 2.986626424235084,
+   "rounds_gd": 19,
+   "rounds_hb": 12
+  },
+  {
+   "rho": 0.249,
+   "sigma": 3,
+   "kappa": 18.5066597149999,
+   "rounds_gd": 115,
+   "rounds_hb": 35
+  },
+  {
+   "rho": 0.249,
+   "sigma": 10,
+   "kappa": 158.21353473135264,
+   "rounds_gd": 950,
+   "rounds_hb": 108
+  },
+  {
+   "rho": 0.249,
+   "sigma": 30,
+   "kappa": 527.7794429738948,
+   "rounds_gd": 3136,
+   "rounds_hb": 205
+  },
+  {
+   "rho": 0.249,
+   "sigma": 100,
+   "kappa": 720.0498070270829,
+   "rounds_gd": 4270,
+   "rounds_hb": 242
+  }
+ ],
+ "slope_gd_kappa_gt5": 0.9861260958403647,
+ "slope_hb_kappa_gt5": 0.5299428616383586
+}

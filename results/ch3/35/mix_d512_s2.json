@@ -1,0 +1,22 @@
+{
+ "exp": "3.5",
+ "kind": "mix",
+ "d": 512,
+ "seed": 2,
+ "R2_true": 0.7248332500457764,
+ "whole_err": 0.03853193297982216,
+ "whole_dep": 0.52070152759552,
+ "whole_comember_sens": 1.0435199737548828,
+ "true_comember_sens": 1.479211688041687,
+ "whole_train_s": 472.8014602661133,
+ "whole_mix_onmode": 0.9901041984558105,
+ "whole_mix_tv": 0.08280491083860397,
+ "whole_mix_bothmodes": 1.0,
+ "node_err": 0.7424896955490112,
+ "node_dep": 0.021534057334065437,
+ "node_comember_sens": 0.0,
+ "node_train_s": 452.2812819480896,
+ "node_mix_onmode": 0.9690625071525574,
+ "node_mix_tv": 0.8752003312110901,
+ "node_mix_bothmodes": 0.0
+}

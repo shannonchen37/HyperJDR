@@ -1,0 +1,16 @@
+{
+ "exp": "3.5",
+ "kind": "gauss",
+ "d": 512,
+ "seed": 0,
+ "R2_true": 0.502004086971283,
+ "whole_err": 0.05515695735812187,
+ "whole_dep": 0.2672174870967865,
+ "whole_comember_sens": 0.5078749060630798,
+ "true_comember_sens": 1.0038785934448242,
+ "whole_train_s": 468.3081519603729,
+ "node_err": 0.5172888040542603,
+ "node_dep": 0.017721028998494148,
+ "node_comember_sens": 0.0,
+ "node_train_s": 465.03449964523315
+}

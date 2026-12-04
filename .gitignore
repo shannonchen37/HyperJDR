@@ -1,0 +1,9 @@
+# Trained denoisers, logs and scratch output (recreated by the scripts)
+ckpt/
+logs/
+data/
+smoke/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

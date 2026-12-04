@@ -1,0 +1,19 @@
+{
+ "exp": "3.4",
+ "d": 64,
+ "N": 2000,
+ "seed": 1,
+ "oracle_err_vs_sample": 0.4003404974937439,
+ "jit_test_query": 0.013688781298696995,
+ "jit_test_odemean": 0.025986164808273315,
+ "jit_train_query": 0.012590945698320866,
+ "jit_train_odemean": 0.02910548448562622,
+ "jit_train_s": 479.14767718315125,
+ "jit_final_loss": 0.2368248850107193,
+ "ddpm_test_query": 10358.9541015625,
+ "ddpm_test_odemean": 0.026844508945941925,
+ "ddpm_train_query": 10323.8916015625,
+ "ddpm_train_odemean": 0.02918190136551857,
+ "ddpm_train_s": 471.2537500858307,
+ "ddpm_final_loss": 0.014618955552577972
+}
